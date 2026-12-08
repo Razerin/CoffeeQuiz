@@ -47,14 +47,3 @@ Decaf answers only match decaf coffees.
 5. How bright should it be? (bright & fruity / balanced / low & mellow)
 6. How are you brewing it? (espresso / drip / pour over / French press / pods)
 7. Regular or decaf? (regular / decaf / half-caf)
-
-## The coffees
-
-Ethiopian Yirgacheffe, Kenya AA, Colombian Huila, Brazil Cerrado,
-Sumatra Mandheling, Guatemala Antigua, Espresso Blend, Decaf Colombian,
-Decaf Sumatra, Costa Rica Tarrazú, Ethiopia Sidamo, Rwanda Bourbon,
-Peru Cajamarca, Mexico Chiapas, Honduras Marcala, Tanzania Peaberry,
-Jamaica Blue Mountain, Hawaii Kona, Yemen Mocha, Monsoon Malabar,
-Italian Roast, French Roast, Vienna Roast, Cold Brew Blend,
-Breakfast Blend, House Blend, Half-Caf Blend, Decaf Ethiopia,
-Decaf French Roast.
