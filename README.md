@@ -1,10 +1,25 @@
-# CoffeeQuiz — a coffee recommendation Mac app
+# CoffeeQuiz — a coffee recommendation app
 
-A SwiftUI macOS app that asks a series of questions about how you like your
-coffee, then recommends a coffee to try — with a brief explanation of any
-jargon (body, bitterness, brightness, roast) via the ⓘ buttons.
+CoffeeQuiz asks a series of questions about how you like your coffee, then
+recommends a coffee to try — with a brief explanation of any jargon (body,
+bitterness, brightness, roast) via the ⓘ buttons.
+
+## Platforms
+
+CoffeeQuiz was originally built for **macOS** as a native SwiftUI app. It is
+not macOS-only anymore: the same V2 program is also being brought to
+**Windows** and **Linux** with a shared C# + Avalonia codebase. The platform
+ports do not add new quiz features, so they remain V2 rather than becoming a
+new version.
+
+- **macOS (original)** — native SwiftUI, on the `macos` branch, with separate
+  Apple Silicon (`arm64`) and Intel (`x86_64`) DMG packages in Releases.
+- **Windows** — C# + Avalonia, on the `Windows` branch.
+- **Linux** — the same shared C# + Avalonia codebase, on the `Linux` branch.
 
 ## What's in here
+
+The original macOS app:
 
 - `CoffeeQuiz/CoffeeQuizApp.swift` — app entry point
 - `CoffeeQuiz/ContentView.swift` — start screen, quiz flow, option rows, result screen
@@ -13,12 +28,49 @@ jargon (body, bitterness, brightness, roast) via the ⓘ buttons.
 - `CoffeeQuiz/CoffeeQuiz.entitlements` — sandbox entitlements
 - `CoffeeQuiz.xcodeproj/project.pbxproj` — the Xcode project file
 
+The Windows/Linux port (on the `Windows` and `Linux` branches):
+
+- `src/CoffeeQuiz/Models.cs` — the 7 questions, 29 coffees, and scoring engine
+- `src/CoffeeQuiz/MainWindow.axaml` — the Avalonia window layout
+- `src/CoffeeQuiz/MainWindow.axaml.cs` — start screen, quiz flow, and result screen
+
 ## How to run it
+
+### macOS
 
 1. Unzip this folder anywhere on your Mac.
 2. Double-click `CoffeeQuiz.xcodeproj`.
 3. Press **Cmd+R** to build and run.
-4. Or (Easier Option) head to releases and grab the latest available DMG package.
+4. Or (Easier Option) head to Releases and grab the DMG for your Mac:
+   `CoffeeQuiz-arm64.dmg` for Apple Silicon or `CoffeeQuiz-x86_64.dmg` for
+   Intel. The app is ad-hoc signed, so right-click it and choose Open on first
+   launch.
+
+### Windows
+
+1. Check out the `Windows` branch.
+2. Install the .NET SDK.
+3. From the repository folder, run:
+
+```powershell
+dotnet run --project src/CoffeeQuiz
+```
+
+Dedicated Windows x64 and ARM64 packages will be published as a V2 release
+for Windows.
+
+### Linux
+
+1. Check out the `Linux` branch.
+2. Install the .NET SDK.
+3. From the repository folder, run:
+
+```sh
+dotnet run --project src/CoffeeQuiz
+```
+
+Dedicated Linux x64 and ARM64 packages will be published as a V2 release for
+Linux.
 
 Notes:
 - Deployment target is macOS 14.0, Swift 5.
