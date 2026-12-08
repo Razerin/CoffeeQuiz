@@ -68,3 +68,7 @@ Decaf answers only match decaf coffees.
 5. How bright should it be? (bright & fruity / balanced / low & mellow)
 6. How are you brewing it? (espresso / drip / pour over / French press / pods)
 7. Regular or decaf? (regular / decaf / half-caf)
+
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md) for ideas that could justify a future V3.
