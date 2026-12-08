@@ -19,20 +19,9 @@ new version.
 
 ## What's in here
 
-The original macOS app:
-
-- `CoffeeQuiz/CoffeeQuizApp.swift` — app entry point
-- `CoffeeQuiz/ContentView.swift` — start screen, quiz flow, option rows, result screen
-- `CoffeeQuiz/Models.swift` — the 7 questions, 29 coffees, and the scoring engine
-- `CoffeeQuiz/Assets.xcassets` — app icon set + coffee-brown accent color
-- `CoffeeQuiz/CoffeeQuiz.entitlements` — sandbox entitlements
-- `CoffeeQuiz.xcodeproj/project.pbxproj` — the Xcode project file
-
-The Windows/Linux port (on the `Windows` and `Linux` branches):
-
-- `src/CoffeeQuiz/Models.cs` — the 7 questions, 29 coffees, and scoring engine
-- `src/CoffeeQuiz/MainWindow.axaml` — the Avalonia window layout
-- `src/CoffeeQuiz/MainWindow.axaml.cs` — start screen, quiz flow, and result screen
+The original native SwiftUI macOS app, plus the shared C# + Avalonia port for
+Windows and Linux. Each version contains the same seven questions, 29 coffee
+recommendations, and scoring logic.
 
 ## How to run it
 
@@ -48,29 +37,9 @@ The Windows/Linux port (on the `Windows` and `Linux` branches):
 
 ### Windows
 
-1. Check out the `Windows` branch.
-2. Install the .NET SDK.
-3. From the repository folder, run:
-
-```powershell
-dotnet run --project src/CoffeeQuiz
-```
-
-Dedicated Windows x64 and ARM64 packages will be published as a V2 release
-for Windows.
-
-### Linux
-
-1. Check out the `Linux` branch.
-2. Install the .NET SDK.
-3. From the repository folder, run:
-
-```sh
-dotnet run --project src/CoffeeQuiz
-```
-
-Dedicated Linux x64 and ARM64 packages will be published as a V2 release for
-Linux.
+Download the Windows V2 package for your PC from Releases, unzip it, and
+double-click `CoffeeQuiz.exe`. Use the x64 package for most Windows PCs or the
+ARM64 package for Windows on ARM. No .NET SDK or other install is needed.
 
 Notes:
 - Deployment target is macOS 14.0, Swift 5.
