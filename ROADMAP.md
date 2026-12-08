@@ -16,4 +16,4 @@ quiz gives a recommendation:
   something like their recommendation.
 
 Nothing here is committed or scheduled; these are candidates for whenever a
-V3 makes sense.
+V3 rolls out.
