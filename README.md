@@ -46,17 +46,31 @@ The Windows/Linux port (on the `Windows` and `Linux` branches):
    Intel. The app is ad-hoc signed, so right-click it and choose Open on first
    launch.
 
-### Windows and Linux
+### Windows
 
-Check out the `Windows` or `Linux` branch and run the shared Avalonia project
-with the .NET SDK:
+1. Check out the `Windows` branch.
+2. Install the .NET SDK.
+3. From the repository folder, run:
+
+```powershell
+dotnet run --project src/CoffeeQuiz
+```
+
+Dedicated Windows x64 and ARM64 packages will be published as a V2 release
+for Windows.
+
+### Linux
+
+1. Check out the `Linux` branch.
+2. Install the .NET SDK.
+3. From the repository folder, run:
 
 ```sh
 dotnet run --project src/CoffeeQuiz
 ```
 
-Dedicated Windows and Linux architecture packages will be published as V2
-releases for those platforms.
+Dedicated Linux x64 and ARM64 packages will be published as a V2 release for
+Linux.
 
 Notes:
 - Deployment target is macOS 14.0, Swift 5.
