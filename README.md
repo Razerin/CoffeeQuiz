@@ -18,7 +18,7 @@ jargon (body, bitterness, brightness, roast) via the ⓘ buttons.
 1. Unzip this folder anywhere on your Mac.
 2. Double-click `CoffeeQuiz.xcodeproj`.
 3. Press **Cmd+R** to build and run.
-4. Or (Easier Option) head to releases and grab the latest available DMG package.
+4. Or (Easier Option) head to releases and grab the DMG for your Mac: `CoffeeQuiz-arm64.dmg` for Apple Silicon, `CoffeeQuiz-x86_64.dmg` for Intel. The app is ad-hoc signed, so right-click it and choose Open on first launch.
 
 Notes:
 - Deployment target is macOS 14.0, Swift 5.
